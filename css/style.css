@@ -721,6 +721,7 @@ html[data-theme="light"] .hero-contact-strip a:hover {
   height: 100%;
   object-fit: cover;
   object-position: center 22%;
+  transform-origin: center 22%;
   transition: transform var(--transition-normal);
 }
 
